@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Anfaapp">
+        <activity
+            android:name=".AddLiveUpdateActivity"
+            android:exported="false" />
+        <activity
+            android:name=".QrDisplayActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ValidateTicketActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MyTicketsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TicketPurchaseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditLiveMatchFormActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditLiveMatchListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DeleteLiveMatchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ViewLiveMatchesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CreateLiveMatchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LiveMatchDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FutureTablesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FutureDeleteTableActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FutureAddMatchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FutureAddTableActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FutureTablesDashboard"
+            android:exported="false" />
+        <activity
+            android:name=".AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DeleteTableActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddMatchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddTableActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TablesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".auth.RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <meta-data
+            android:name="com.google.android.gms.wallet.api.enabled"
+            android:value="true" />
+
+    </application>
+
+</manifest>
